@@ -1,88 +1,71 @@
-<h1 align="center">Hi there, I'm Arslan 👋</h1>
+# Hi, I'm Arslan Ali
 
-<p align="center">
-  <b>Software Engineering Student @ SEECS NUST · Co-founder @ Kantay.pk</b><br/>
-  <i>Building things that matter — ML, backend systems & Android apps</i>
-</p>
+**Software Engineering Student | Software Developer**
 
-<p align="center">
-  <a href="https://linkedin.com/in/arslan-ali-23793730a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:arslanalik2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Islamabad%2C%20PK-1DA462?style=flat" alt="Location"/>
-  <img src="https://komarev.com/ghpvc/?username=arslanali372006&color=blueviolet&style=flat&label=Profile+views" alt="Profile views"/>
-</p>
+Interested in building software, backend systems, and machine learning applications.
 
 ---
 
-## 🧑‍💻 About me
+## About
 
-- 🎓 Software Engineering student at **SEECS, NUST Islamabad**
-- 🚀 Co-founded Kantay.pk — working on real-world product challenges
-- 🔍 Actively exploring opportunities in ML, backend, and data engineering
-- 🤝 Open to collaborating on Python, ML, or Android projects
+- Software Engineering student at SEECS, NUST.
+- Exploring backend development, machine learning, and data engineering.
+- Interested in software architecture, problem-solving, and building practical applications.
 
 ---
 
-## 🛠️ Tech Stack
+## Technical Skills
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-000000?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-000000?style=flat&logo=mysql&logoColor=white)
 
 **Frameworks & Libraries**
 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat&logo=fastapi&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-000000?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-000000?style=flat&logo=pandas&logoColor=white)
 
-**Tools & Platforms**
+**Tools & Technologies**
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?style=flat&logo=linux&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-000000?style=flat&logo=sqlite&logoColor=white)
+![Android](https://img.shields.io/badge/Android-000000?style=flat&logo=android&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-000000?style=flat&logo=jupyter&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-| Project | Description | Stack |
+| Project | Description | Technologies |
 |---|---|---|
-| [**BusinessAnalyser**](https://github.com/arslanali372006/BusinessAnalyser) | Data analysis pipeline for business insights | Python, pandas |
-| [**AIT-Search**](https://github.com/arslanali372006/AIT-Search) | Search and NLP exploration tool | Python |
-| [**NeuroNudge**](https://github.com/arslanali372006/NeuroNudge) | Android productivity & habit-nudging app | Java, SQLite |
-| [**House-Price-Predictor**](https://github.com/arslanali372006/House-Price-Predictor) | ML regression model for real estate pricing | Jupyter, scikit-learn |
-| [**Medals-Predictor**](https://github.com/arslanali372006/Medals-Predictor) | Predicts Olympic medal outcomes | Jupyter, pandas |
+| [BusinessAnalyser](https://github.com/arslanali372006/BusinessAnalyser) | Data analysis pipeline for business insights | Python, Pandas, Flask |
+| [AIT-Search](https://github.com/arslanali372006/AIT-Search) | Search engine with NLP capabilities | Python |
+| [NeuroNudge](https://github.com/arslanali372006/NeuroNudge) | Android productivity application | Java, SQLite |
+| [House-Price-Predictor](https://github.com/arslanali372006/House-Price-Predictor) | Machine learning model for real estate price prediction | Python, Scikit-learn |
+| [Medals-Predictor](https://github.com/arslanali372006/Medals-Predictor) | Olympic medal prediction using machine learning | Python, Pandas |
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arslanali372006&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" alt="Arslan's GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arslanali372006&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=arslanali372006&show_icons=true&theme=default&hide_border=true&title_color=000000&text_color=000000&icon_color=000000" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arslanali372006&layout=compact&theme=default&hide_border=true&title_color=000000&text_color=000000" height="160" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arslanali372006&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arslanali372006&theme=default&hide_border=true&ring=000000&fire=000000&currStreakLabel=000000" />
 </p>
 
 ---
 
-## 📬 Get in touch
+## Connect
 
-- 💼 LinkedIn: [arslan-ali-23793730a](https://linkedin.com/in/arslan-ali-23793730a)
-- 📧 Email: arslanalik2006@gmail.com
-- 🌐 Startup: [kantay.pk](https://www.instagram.com/kantay.pk/)
-
-<p align="center"><i>"The best way to learn is to build."</i></p>
+[LinkedIn](https://linkedin.com/in/arslan-ali-23793730a) · [Email](mailto:arslanalik2006@gmail.com) · [GitHub](https://github.com/arslanali372006)
